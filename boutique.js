@@ -11,6 +11,10 @@
     this.jeu.splice(index, 1);
   }
 
+  afficherjeux(jeu) {
+   return this(jeu);
+  }
+
   nombreJeu() {
     return this.jeu.length;
   }
