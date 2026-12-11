@@ -1,4 +1,4 @@
-class Jeu {
+ export class Jeu {
   constructor(nom, prix, catégorie) {
     this.nom = nom;
     this.prix = prix;

@@ -1,4 +1,4 @@
-class Boutique {
+ export class Boutique {
   constructor() {
     this.jeu = [];
   }

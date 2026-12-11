@@ -1,5 +1,5 @@
 
-function calculerPromo(prix) {
+ export function calculerPromo(prix) {
   if (prix > 60) {
     return (prix * 0.4).toFixed(2);
   }
@@ -7,7 +7,7 @@ function calculerPromo(prix) {
   return prix;
 }
 
-function verifierprix(prix){
+export function verifierprix(prix){
 if (prix > 70){
     return ("Jeu cher");
 }
