@@ -15,7 +15,7 @@ Boutique.ajouterJeu(new Jeu("Elden Ring", 75,"Survie"));
 const compteur = document.getElementById("compteur");
 const listejeu = document.getElementById("liste-jeux");
 const form = document.getElementById("jeu-form");
-function afficherjeux(liste = Boutique.jeux) {
+function afficherListe(liste = Boutique.jeux) {
   listejeu.innerHTML = "";
 
   liste.forEach((Jeux, index) => {
@@ -47,9 +47,9 @@ function afficherjeux(liste = Boutique.jeux) {
   compteur.textContent = 'Nombre de jeux : ${Jeu.nombreJeux()}';
 }
 
-const formulaire = document.querySelector(".formulaire");
+'const form-jeu = document.querySelector(".formulaire")';
 
-formulaire.addEventListener("submit", (event)=>{
+form-jeu.addEventListener("submit", (event)=>{
     event.preventDefault();
     const Nom = document.getElementById("Nom").value;
     const prix = Number(document.getElementById("Prix").value);
