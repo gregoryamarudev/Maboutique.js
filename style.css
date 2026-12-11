@@ -1,4 +1,3 @@
-
 * {
     margin: 0;
     padding: 0;
@@ -36,11 +35,31 @@ button {
     padding: 10px;
     border-radius: 10%;
     background-color: aquamarine;
-   
+
 }
 
+#compteur {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
 
+.carte-jeux {
+    background: white;
+    width: 250px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,.1);
+}
 
+.carte-jeux h3 {
+    margin-bottom: 10px;
+}
 
+.carte-jeux p {
+    margin-bottom: 8px;
+}
 
-
+.btnjeuchers {
+    border: 3px solid orange;
+    background: #fff5db;
+}

@@ -18,7 +18,7 @@ const form = document.getElementById("jeu-form");
 function afficherListe(liste = Boutique.jeux) {
   listejeu.innerHTML = ""
 
-  liste.forEach((Jeux,index) => {
+  liste.forEach((Jeux) => {
     const promo = calculerPromo(jeu.prix);
     listejeu.innerHTML += "";
     
