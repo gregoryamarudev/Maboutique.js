@@ -16,13 +16,13 @@ const compteur = document.getElementById("compteur");
 const listejeu = document.getElementById("liste-jeux");
 const form = document.getElementById("jeu-form");
 function afficherListe(liste = Boutique.jeux) {
-  listejeu.innerHTML = "";
+  listejeu.innerHTML = ""
 
-  liste.forEach((Jeux, index) => {
+  liste.forEach((Jeux,index) => {
     const promo = calculerPromo(jeu.prix);
     listejeu.innerHTML += "";
-        
-            <div class="carte-jeux">
+    
+             <div class="carte-jeux">
             
                 <h3>${Jeux.titre}</h3>
                 
@@ -39,7 +39,7 @@ function afficherListe(liste = Boutique.jeux) {
                     Supprimer
                 </button>
             
-            </div>
+              </div>
         
         "";
   });
