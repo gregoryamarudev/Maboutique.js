@@ -46,3 +46,22 @@ function afficherjeux(liste = Boutique.jeux) {
 
   compteur.textContent = 'Nombre de jeux : ${Jeu.nombreJeux()}';
 }
+
+const formulaire = document.querySelector(".formulaire");
+
+formulaire.addEventListener("submit", (event)=>{
+    event.preventDefault();
+    const Nom = document.getElementById("Nom").value;
+    const prix = Number(document.getElementById("Prix").value);
+    const Catégories = document.getElementById("Catégories").value;
+
+    console.log();
+    
+    if (Nom === "" || prix == 0 || Catégories === "") {
+        alert("Remplissez tous les champs")
+    }else{
+        let jeux = new jeu (Nom, prix, Catégories);
+    cinema.ajouterjeu(jeux);
+    }
+    afficherListe()
+})
