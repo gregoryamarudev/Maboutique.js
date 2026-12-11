@@ -11,7 +11,7 @@ Boutique.ajouterJeu(new Jeu("Minecraft", 45,"Survie"));
 Boutique.ajouterJeu(new Jeu("EA FC", 40,"Sport"));
 Boutique.ajouterJeu(new Jeu("Elden Ring", 75,"Survie"));
 
-
+const filtre = document.getElementById("filtre");
 const compteur = document.getElementById("compteur");
 const listejeu = document.getElementById("liste-jeux");
 const form = document.getElementById("jeu-form");
@@ -65,3 +65,32 @@ form-jeu.addEventListener("submit", (event)=>{
     }
     afficherListe()
 })
+
+function supprimerjeux(index) {
+  Jeu.supprimerjeux(index);
+
+  afficherjeux();
+}
+
+
+filtre.addEventListener("input", () => {
+  const recherche = filtre.value.toLowerCase();
+
+  const resultat = Jeu.jeux.filter((Jeux) =>
+    Jeux.titre.toLowerCase().includes(recherche),
+  );
+
+  afficherJeux(resultat);
+});
+
+ btnjeuchers.addEventListener("click", () => {
+  const cartes = document.querySelectorAll(".carte-jeux");
+
+  Jeu.jeux.forEach((Jeux, index) => {
+    if (Jeux.prix > 60) {
+      cartes[index].classList.add("prix-chers");
+    }
+  });
+});
+
+afficherjeux();
