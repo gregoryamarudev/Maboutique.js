@@ -18,7 +18,7 @@ body {
 }
 
 h1 {
-    color: #E50914;
+    color: #091fe5;
     font-size: 2.5rem;
     margin-bottom: 35px;
 }
@@ -30,6 +30,14 @@ legend {
 }
 
 
+input,
+select,
+button {
+    padding: 10px;
+    border-radius: 10%;
+    background-color: aquamarine;
+   
+}
 
 
 
