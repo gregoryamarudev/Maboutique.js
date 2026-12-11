@@ -12,14 +12,15 @@ Boutique.ajouterJeu(new Jeu("EA FC", 40,"Sport"));
 Boutique.ajouterJeu(new Jeu("Elden Ring", 75,"Survie"));
 
 
-
+const compteur = document.getElementById("compteur");
+const listejeu = document.getElementById("liste-jeux");
+const form = document.getElementById("jeu-form");
 function afficherjeux(liste = Boutique.jeux) {
   listejeu.innerHTML = "";
 
   liste.forEach((Jeux, index) => {
     const promo = calculerPromo(jeu.prix);
-
-    listeJeu.innerHTML += "";
+    listejeu.innerHTML += "";
         
             <div class="carte-jeux">
             
